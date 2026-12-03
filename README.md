@@ -2,6 +2,10 @@
 
 Studio tooling for the DataAsset-Driven Design runtime: create-asset menus, type icons, live variable editing, a default-payload Raise, listener ownership, a bounded event timeline, an overview window and wire validation. It depends on `org.mass4.turian.ddd` and the engine's editor services.
 
+## Screenshots
+
+![Editing a DataAsset response in Studio with the DataAsset-driven editor and the asset browser](Brick~/Presentation/screenshot-1.png)
+
 ## Installation
 
 Install the brick in Studio's brick workspace together with the matching `org.mass4.turian.ddd` runtime brick. Studio discovers the plugin through the editor precast assembly; it is not compiled into Studio.

@@ -7,6 +7,12 @@
   "license": "MPL-2.0",
   "scopes": ["studio"],
   "categories": ["turian:editor"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "DataAsset-Driven Design: Wire gameplay with designer-authored assets" },
+      { "path": "screenshot-1.png", "caption": "Editing a DataAsset response in Studio with the DataAsset-driven editor and the asset browser" }
+    ]
+  },
   "dependencies": {
     "org.mass4.turian.ddd": "^1.0.0"
   },
