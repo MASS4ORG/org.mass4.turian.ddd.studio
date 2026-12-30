@@ -13,5 +13,4 @@ jobs:
       source-test-dependency: '{"repository":"MASS4ORG/org.mass4.turian.ddd","ref":"v1.0.0","path":"org.mass4.turian.ddd"}'
       source-tests: Brick~/Tests/Turian.DataAssetDriven.Studio.Tests/Turian.DataAssetDriven.Studio.Tests.csproj
     secrets:
-      BRICKS_SIGNING_KEY: ${{ secrets.BRICKS_SIGNING_KEY }}
       BRICKS_STORE_ACCESS_TOKEN: ${{ secrets.BRICKS_STORE_ACCESS_TOKEN }}

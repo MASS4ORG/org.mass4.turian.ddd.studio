@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <Version>1.1.1</Version>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFramework>net11.0</TargetFramework>
         <ImplicitUsings>disable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
@@ -17,7 +17,7 @@
     <ItemGroup>
         <ProjectReference Include="$(GuinevereLocalPath)/Guinevere.Excalibur/Guinevere.Excalibur.csproj"
                           Condition="'$(GuinevereLocalPath)' != ''"/>
-        <PackageReference Include="MASS4.Guinevere.Excalibur" Version="[7.1.0]"
+        <PackageReference Include="MASS4.Guinevere.Excalibur" Version="7.*"
                           Condition="'$(GuinevereLocalPath)' == ''"/>
     </ItemGroup>
     <Target Name="PrecastEditorAssemblies" AfterTargets="Build"
