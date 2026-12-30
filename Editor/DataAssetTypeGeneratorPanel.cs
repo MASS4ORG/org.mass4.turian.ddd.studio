@@ -56,7 +56,7 @@ public sealed class DataAssetTypeGeneratorPanel(SettingsService settings, Func<l
         {
             gui.DrawBackgroundRect(interaction.OnHover() ? theme.Hover : theme.Chrome, 3);
         }
-        gui.DrawText("Generate C# types", theme.Text(13), theme.Ink);
+        gui.DrawText("Generate C# types", theme.FontSizeLarge, theme.Ink);
         return gui.Pass == Pass.Pass2Render && interaction.OnClick();
     }
 
@@ -83,6 +83,6 @@ public sealed class DataAssetTypeGeneratorPanel(SettingsService settings, Func<l
     static void Line(Gui gui, string text)
     {
         using var line = gui.Node(-1, 28).ExpandWidth().Enter();
-        gui.DrawText(text, ThemeTokens.Current.Text(12), ThemeTokens.Current.Ink);
+        gui.DrawText(text, color: ThemeTokens.Current.Ink);
     }
 }
